@@ -1,7 +1,7 @@
 Make sure you have all [pre-requisites installed]().
 # OSX
 1. Install Python: `brew install python`
-2. insert the Homebrew directory at the top of your PATH environment variable. Update your `~/.bash_profile` with 
+2. insert the Homebrew directory at the top of your [PATH environment variable](https://superuser.com/questions/284342/what-are-path-and-other-environment-variables-and-how-can-i-set-or-use-them). Update your [`~/.bash_profile`](https://superuser.com/questions/183870/difference-between-bashrc-and-bash-profile) with 
 `export PATH=/usr/local/bin:/usr/local/sbin:$PATH`
 # Windows
 _todo_
