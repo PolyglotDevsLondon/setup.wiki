@@ -7,8 +7,16 @@
 ## Python
 Follow the instructions on the [Python Setup Wiki](wiki/Python-Setup)
 ## Code Editors
-* [Sublime](https://www.sublimetext.com/)
-* [VS Code](https://code.visualstudio.com/)
+### Sublime
+⬇️ [Download](https://www.sublimetext.com/)
+### VS Code
+⬇️ [Download](https://code.visualstudio.com/)
+
+Once setup, with your VS Code open do `Shift + Cmd + p` which will bring up the Extensions install screen. In the extensions search find the extensions mentioned below and hit Install:
+Extensions:
+* Git Lens
+* TODO Highlighter
+* Spell Checker
 
 ## Front End
 _Coming soon!_
