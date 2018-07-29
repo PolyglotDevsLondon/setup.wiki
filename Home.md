@@ -8,6 +8,8 @@
 ## Python
 Follow the instructions on the [Python Setup Wiki](/wiki/Python-Setup)
 ## Code Editors
+* [Sublime](https://www.sublimetext.com/)
+* [VS Code](https://code.visualstudio.com/)
 
 ## Git & Github
 
