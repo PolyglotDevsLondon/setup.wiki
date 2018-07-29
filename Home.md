@@ -26,6 +26,7 @@ _Coming soon!_
 2. Get an account on [Github](https://github.com/join)
 3. PM you username to Lili on Slack to be added to the repo & organisation.
 4. [Make your contributions to this organisation public](https://help.github.com/articles/publicizing-or-hiding-your-private-contributions-on-your-profile/). This will ensure that any work you do is visible on Github as part of this project which is always great for recruiters/employers to see.
+5. Make sure your Git config is all setup, [follow this guide](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup)
 
 ## Tickets & Google Drive
 🎟 [Trello Delivery Board](https://trello.com/b/JOTspGgX/delivery)
