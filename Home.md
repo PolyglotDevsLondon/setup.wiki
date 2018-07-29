@@ -1,4 +1,10 @@
-# Setup
+# Pre-requisites
+## Dev enviroment
+1. Download [X-code tools](https://developer.apple.com/xcode/)
+2. Download [iTerm terminal](https://www.iterm2.com/) (or any other preferred terminal)
+3. Install [Git](https://git-scm.com/download/mac)
+4. Install [Homebrew (package manager)](https://brew.sh/#install)
+5. 
 
 ## Python
 
