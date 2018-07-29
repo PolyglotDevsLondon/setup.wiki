@@ -10,6 +10,9 @@ Follow the instructions on the [Python Setup Wiki](wiki/Python-Setup)
 * [Sublime](https://www.sublimetext.com/)
 * [VS Code](https://code.visualstudio.com/)
 
+## Front End
+_Coming soon!_
+
 ## Git & Github
 1. Install [Git](https://git-scm.com/download/mac)
 2. Get an account on [Github](https://github.com/join)
