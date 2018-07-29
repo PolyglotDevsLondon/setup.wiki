@@ -4,10 +4,9 @@
 2. Download [iTerm terminal](https://www.iterm2.com/) (or any other preferred terminal)
 3. Install [Git](https://git-scm.com/download/mac)
 4. Install [Homebrew (package manager)](https://brew.sh/#install)
-5. 
 
 ## Python
-[Python Setup Wiki](/wiki/Python-Setup)
+Follow the instructions on the [Python Setup Wiki](/wiki/Python-Setup)
 ## Code Editors
 
 ## Git & Github
