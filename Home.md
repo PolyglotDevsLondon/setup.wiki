@@ -7,7 +7,7 @@
 5. 
 
 ## Python
-
+[Python Setup Wiki](/wiki/Python-Setup)
 ## Code Editors
 
 ## Git & Github
