@@ -8,6 +8,11 @@ Homebrew installs [pip](https://pip.pypa.io/en/stable/quickstart/) which is the 
 `python --version`
 
 # Windows
-_todo_
+1. Download Python 3 from [Python.org](https://www.python.org/downloads/) and install it (be sure to check the *Add Python 3.x to PATH* checkbox during the installation)
+2. Check Python is installed by running the following command in the terminal:
+`python --version`
+3. Install virtualenv with the following command: `pip install virtualenv` (or `python -m pip install virtualenv` if the first one is not working)
+4. Install virtualenvwrapper with the following command: `pip install virtualenvwrapper-win` (or `python -m pip install virtualenvwrapper-win` if the first one is not working)
+
 # Linux
 _todo_
