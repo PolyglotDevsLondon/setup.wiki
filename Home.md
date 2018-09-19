@@ -5,7 +5,8 @@
 4. Install [Homebrew (package manager)](https://brew.sh/#install)
 
 ## Python
-Follow the instructions on the [Python Setup Wiki](wiki/Python-Setup)
+Follow the instructions on the [Python Setup Wiki](wiki/Python-Setup).
+
 Rather strangely, python defaults to version 2.x, instead of version 3.x (which is the latest, and required to work with the latest Django). In order to avoid errors arising from forgetting to use python3, it may be helpful to alias `python` to `python3`. To do this, simply run:
 `alias python=python3`
 and then check you've successfully added the alias by just running `alias` by itself.
