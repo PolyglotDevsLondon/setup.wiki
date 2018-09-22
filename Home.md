@@ -41,3 +41,43 @@ _Coming soon!_
 
 Ping your email to Lili to be added to the Google Drive folder & Trello
 **Please note, if you are inactive for more than 2 months your access will be removed. You can re-request access once you are active again.**
+
+## Database 
+
+We will be using Postgres. Here's how to set it up for different environments
+
+### Mac OSX
+
+Download and install Postgres using https://postgresapp.com/.
+Once you have installed click initialise
+You should see three databases _yourusername_ postgres and template1
+
+Run this in your terminal:
+``` 
+sudo mkdir -p /etc/paths.d &&
+echo /Applications/Postgres.app/Contents/Versions/latest/bin | sudo tee /etc/paths.d/postgresapp
+```
+
+This will let you run psql command from anywhere. Either double click on once of the databases in postgresapp
+or go to bash and type 
+
+```
+$ psql 
+```
+You will see something similar to this:
+
+```
+psql (10.5)
+Type "help" for help.
+
+_username_=#
+```
+
+Create a new database called listsing
+
+```
+# CREATE DATABASE listings;
+# CREATE ROLE listings WITH LOGIN PASSWORD 'polyglot123';
+# GRANT ALL PRIVILEGES ON DATABASE listings TO listings;
+# ALTER USER listings CREATEDB;
+```
