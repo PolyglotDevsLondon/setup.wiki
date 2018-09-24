@@ -73,11 +73,11 @@ Type "help" for help.
 _username_=#
 ```
 
-Create a new database called listsing
+Create a new database called listings
 
 ```
 # CREATE DATABASE listings;
-# CREATE ROLE listings WITH LOGIN PASSWORD 'polyglot123';
+# CREATE ROLE listings WITH LOGIN PASSWORD 'yourpassword';
 # GRANT ALL PRIVILEGES ON DATABASE listings TO listings;
 # ALTER USER listings CREATEDB;
 ```
